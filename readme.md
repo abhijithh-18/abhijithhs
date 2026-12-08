@@ -54,6 +54,10 @@ I am a **Computer Science and Engineering** undergraduate at **Amrita Vishwa Vid
 
 ## 📫 Connect With Me
 
+* **Linkedin:** https://www.linkedin.com/in/abhijith-s-269429272/
+
+* **TryHackMe:** https://tryhackme.com/p/abhijithh
+
 * **Email:** abhit999@gmail.com
 
 * **Location:** Kollam, Kerala, India
