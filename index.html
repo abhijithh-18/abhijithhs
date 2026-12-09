@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhijith S — Computer Science & Cybersecurity</title>
+  <meta name="description" content="Personal portfolio of Abhijith S — Computer Science undergraduate focusing on Cybersecurity, Web & Network Security, SOC Labs, and Software Projects." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar (AcademicPages Style) -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="#about" class="site-title">Abhijith S</a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link active" data-target="about">About</a>
+        <a href="#security-labs" class="nav-link" data-target="security-labs">Security Labs &amp; Tools</a>
+        <a href="#projects" class="nav-link" data-target="projects">Projects</a>
+        <a href="#cv" class="nav-link" data-target="cv">CV</a>
+        <a href="#hobbies" class="nav-link" data-target="hobbies">Hobbies &amp; Interests</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Two-Column Container -->
+  <div class="page-wrapper">
+
+    <!-- Left Sticky Sidebar -->
+    <aside class="sidebar">
+      <div class="author-card">
+        <div class="avatar-wrapper">
+          <!-- Replace src with 'profile.jpg' after uploading your photo to the repo -->
+          <img
+            src="profile.jpg.jpeg"
+            alt="Abhijith S"
+            class="author-avatar"
+          />
+        </div>
+        <div class="author-info">
+          <h1 class="author-name">Abhijith S</h1>
+          <p class="author-bio">
+            CS Undergrad • OCSP Trainee • Exploring Web &amp; Network Security, SOC Labs, Motorcycling &amp; Acoustic Guitar
+          </p>
+          <ul class="author-links">
+            <li>
+              <span class="icon">📍</span>
+              <span>Kollam, Kerala, India</span>
+            </li>
+            <li>
+              <span class="icon">🎓</span>
+              <span>Amrita Vishwa Vidyapeetham</span>
+            </li>
+            <li>
+              <span class="icon">✉️</span>
+              <a href="mailto:abhit999@gmail.com">abhit999@gmail.com</a>
+            </li>
+            <li>
+              <span class="icon">💻</span>
+              <a href="https://github.com/abhijithh-18" target="_blank" rel="noopener noreferrer">github.com/abhijithh-18</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Main Content Area -->
+    <main class="main-content">
+
+      <!-- SECTION: ABOUT -->
+      <section id="about" class="content-section">
+        <h2 class="section-heading">About Me</h2>
+        <p>
+          Hi, I'm <strong>Abhijith</strong> — a Computer Science and Engineering undergraduate at
+          <strong>Amrita Vishwa Vidyapeetham, Amritapuri</strong>. I am currently completing the
+          <strong>Offenso Certified Security Professional (OCSP)</strong> program and building practical,
+          hands-on experience across offensive vulnerability assessment and defensive security monitoring.
+        </p>
+        <p>
+          I enjoy breaking down how systems, networks, and web applications behave under the hood—whether
+          that means intercepting HTTP requests in Burp Suite, analyzing endpoint alerts in Wazuh, or
+          scripting small Python utilities for security labs.
+        </p>
+
+        <h3 class="sub-heading">Core Focus Areas</h3>
+        <div class="focus-grid">
+          <div class="focus-card">
+            <h4>Web &amp; API Security</h4>
+            <p>Manual and proxy-intercepted testing across OWASP Top 10 vulnerability classes, access control flaws, and session handling.</p>
+          </div>
+          <div class="focus-card">
+            <h4>SOC &amp; Log Analysis</h4>
+            <p>Endpoint telemetry, alert triage, and network packet inspection using Wazuh, Splunk, and Wireshark.</p>
+          </div>
+          <div class="focus-card">
+            <h4>Network &amp; AD Fundamentals</h4>
+            <p>Reconnaissance, enumeration, and Active Directory security concepts across Linux and Windows lab environments.</p>
+          </div>
+          <div class="focus-card">
+            <h4>AI &amp; Software Engineering</h4>
+            <p>Building retrieval-augmented LLM study tools in Python and exploring practical AI applications.</p>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider" />
+
+      <!-- SECTION: SECURITY LABS & TOOLS -->
+      <section id="security-labs" class="content-section">
+        <h2 class="section-heading">Cybersecurity Labs &amp; Technical Stack</h2>
+
+        <div class="entry-card">
+          <div class="entry-header">
+            <h3>OWASP Top 10 Web Application Vulnerability Assessment (bWAPP)</h3>
+            <span class="entry-tag">Practical Report</span>
+          </div>
+          <p>
+            Conducted a manual and proxy-intercepted security assessment across 12 vulnerability classes—including
+            SQL Injection, OS Command Injection, Stored/Reflected XSS, CSRF, IDOR, Directory Traversal, and
+            Unrestricted File Upload—using <strong>Burp Suite</strong>. Documented step-by-step Proof of Concepts
+            (PoCs), impact analysis, and remediation steps in a formal assessment report.
+          </p>
+        </div>
+
+        <div class="entry-card">
+          <div class="entry-header">
+            <h3>Hands-On Practice Environments</h3>
+            <span class="entry-tag">Continuous Labs</span>
+          </div>
+          <p>
+            Practicing network enumeration, privilege escalation, Active Directory attack paths, and web exploitation
+            across <strong>PortSwigger Web Security Academy</strong>, <strong>VulnHub</strong>, and
+            <strong>TryHackMe</strong>, alongside CTF problem-solving.
+          </p>
+        </div>
+
+        <h3 class="sub-heading">Tools &amp; Technologies</h3>
+        <div class="skills-table">
+          <div class="skill-row">
+            <span class="skill-category">Offensive &amp; Recon</span>
+            <div class="skill-badges">
+              <span class="badge">Burp Suite</span>
+              <span class="badge">Nmap</span>
+              <span class="badge">Gobuster</span>
+              <span class="badge">BloodHound</span>
+              <span class="badge">MobSF</span>
+              <span class="badge">Kali Linux</span>
+            </div>
+          </div>
+          <div class="skill-row">
+            <span class="skill-category">Defensive &amp; SIEM</span>
+            <div class="skill-badges">
+              <span class="badge">Wazuh</span>
+              <span class="badge">Splunk</span>
+              <span class="badge">Wireshark</span>
+              <span class="badge">Log Analysis</span>
+            </div>
+          </div>
+          <div class="skill-row">
+            <span class="skill-category">Languages &amp; OS</span>
+            <div class="skill-badges">
+              <span class="badge">Python</span>
+              <span class="badge">SQL</span>
+              <span class="badge">C / C++ (Basic)</span>
+              <span class="badge">Linux CLI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="section-divider" />
+
+      <!-- SECTION: PROJECTS -->
+      <section id="projects" class="content-section">
+        <h2 class="section-heading">Projects &amp; Research</h2>
+
+        <div class="entry-card">
+          <div class="entry-header">
+            <h3>StudySage — AI-Powered Exam Prep Platform</h3>
+            <span class="entry-meta">Python • LLM • RAG</span>
+          </div>
+          <p>
+            Built an interactive preparation platform using Large Language Models and Retrieval-Augmented
+            Generation (RAG) in Python. Enables students to practice past question papers interactively and
+            generate concise, context-aware revision notes in real time.
+          </p>
+        </div>
+
+        <div class="entry-card">
+          <div class="entry-header">
+            <h3>LLM-Based End-to-End Robotic Manipulator</h3>
+            <span class="entry-meta">Research Manuscript • ICCCNT 2025</span>
+          </div>
+          <p>
+            Co-authored a technical research manuscript exploring natural-language task planning and control
+            pipelines for robotic manipulation systems using Large Language Models.
+          </p>
+        </div>
+      </section>
+
+      <hr class="section-divider" />
+
+      <!-- SECTION: CV / EXPERIENCE & EDUCATION -->
+      <section id="cv" class="content-section">
+        <h2 class="section-heading">Experience, Education &amp; Courses</h2>
+
+        <h3 class="sub-heading">Experience</h3>
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <strong>Product Management Intern — Agrivator</strong>
+            <span class="timeline-date">08/2023 – 09/2023</span>
+          </div>
+          <p>Managed team workflows, analyzed market trends and customer feedback against internal data, and delivered structured feature recommendations.</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <strong>Full Stack Developer Intern — Trebuchet</strong>
+            <span class="timeline-date">06/2022 – 10/2022</span>
+          </div>
+          <p>Collaborated on front-end 3D model integration and assisted with user authentication workflows on an AR-based web platform.</p>
+        </div>
+
+        <h3 class="sub-heading">Education</h3>
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <strong>B.Tech in Computer Science and Engineering</strong>
+            <span class="timeline-date">2021 – Present</span>
+          </div>
+          <p>Amrita Vishwa Vidyapeetham, Amritapuri, Kerala</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <strong>Higher Secondary Education</strong>
+            <span class="timeline-date">2019 – 2021</span>
+          </div>
+          <p>Saraswati Vidyaniketan Public School, Ernakulam, Kerala</p>
+        </div>
+
+        <h3 class="sub-heading">Certifications &amp; Training</h3>
+        <ul class="clean-list">
+          <li><strong>Offenso Certified Security Professional (OCSP)</strong> — Offenso Hackers Academy (In Progress)</li>
+          <li><strong>AI Infrastructure and Operations Fundamentals</strong> — NVIDIA</li>
+          <li><strong>Generative AI with Large Language Models</strong> — Coursera</li>
+          <li><strong>Google Project Management</strong> — Coursera</li>
+        </ul>
+
+        <h3 class="sub-heading">Community &amp; Leadership</h3>
+        <ul class="clean-list">
+          <li><strong>Organizer — National Level Valorant Tournament for Colleges:</strong> Coordinated logistics and tournament operations across participating colleges in India.</li>
+          <li><strong>Organizer — Workshop on Leadership and Time Management:</strong> Conducted an interactive career and time-management session for school students.</li>
+        </ul>
+      </section>
+
+      <hr class="section-divider" />
+
+      <!-- SECTION: HOBBIES & INTERESTS -->
+      <section id="hobbies" class="content-section">
+        <h2 class="section-heading">Hobbies &amp; Interests</h2>
+        <p class="section-intro">
+          Outside of cybersecurity labs and coursework, here is what keeps me busy:
+        </p>
+
+        <div class="hobbies-grid">
+          <div class="hobby-card">
+            <div class="hobby-icon">🏍️</div>
+            <h3>Motorcycling &amp; Road Trips</h3>
+            <p>
+              I ride a <strong>Triumph Scrambler 400X</strong> across city routes and highways and i really enjoy travelling, going road trips with my friends whether that be a on my motorcycle or in cars
+            </p>
+          </div>
+
+
+          <div class="hobby-card">
+            <div class="hobby-icon">🎮</div>
+            <h3>Competitive FPS &amp; Esports</h3>
+            <p>
+              Retired Counter-Strike player and regular Valorant player. I closely follow Tier-1
+              <strong>CS2</strong> (IEM, PGL) and <strong>VCT</strong> esports rosters and tournament matchups.
+            </p>
+          </div>
+
+          <div class="hobby-card">
+            <div class="hobby-icon">🖥️</div>
+            <h3>PC Hardware &amp; Video Editing</h3>
+            <p>
+              Built my own custom desktop PC setup and enjoy experimenting with color grading and video
+              editing in <strong>DaVinci Resolve</strong>, as well as shooting videos and photos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>© 2026 Abhijith S • Hosted on GitHub Pages</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    // Highlight active navigation link on scroll
+    const sections = document.querySelectorAll('.content-section');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = 'about';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('data-target') === current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
